@@ -1,0 +1,110 @@
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv/
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ChromaDB Vector Store
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-workspace
+*.sublime-project
+.project
+.pydevproject
+.settings/
+.classpath
+
+# Streamlit
+.streamlit/
+.streamlit_cache/
+.streamlit_cache_dir/
+
+# OS specific
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+._*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.log
+
+# User uploaded files (if storing locally)
+uploads/
+downloads/
+temp/
+tmp/
+
+# IPython
+.ipynb_checkpoints/
+*.ipynb
+
+# pytest
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# type checking
+.pyre/
+
+# Ollama
+.ollama/
+ollama_models/
+
+# Local testing files
+test_*.py
+*_test.py
+local_*.py
+
+# OS files
+desktop.ini
+ehthumbs.db
